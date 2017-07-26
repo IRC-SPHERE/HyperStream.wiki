@@ -1,4 +1,8 @@
-In the [SPHERE-HyperStream]() repository, there is an example of the old-style workflow API, which is given below:
+In the [SPHERE-HyperStream](https://github.com/IRC-SPHERE/SPHERE-HyperStream) repository, there is an example of the old- and new-style workflow APIs, which are both given below for comparison.
+
+## Old style API
+
+From [here](https://github.com/IRC-SPHERE/SPHERE-HyperStream/blob/master/scripts/workflows/deploy_localisation_model.py)
 
 ```Python
 workflow_id = "lda_localisation_model_predict:
@@ -113,6 +117,10 @@ with hyperstream.create_workflow(
 ```
 
 Note that the factor creation is done using `w.create_factor()` (and related functions) and that the tools are loaded using `get_tool()`. Using the new API, this now looks like:
+
+## New style API
+
+From [here](https://github.com/IRC-SPHERE/SPHERE-HyperStream/blob/master/scripts/workflows/deploy_localisation_model_new_api.py)
 
 ```Python
 workflow_id = "lda_localisation_model_predict"
